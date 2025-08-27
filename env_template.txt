@@ -1,0 +1,25 @@
+# OpenAI API Configuration
+# Get your API key from: https://platform.openai.com/app/api-keys
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Google AI Configuration (optional)
+# Get your API key from: https://makersuite.google.com/app/apikey
+GOOGLE_API_KEY=your_google_api_key_here
+
+# Azure OpenAI Configuration (optional)
+# AZURE_OPENAI_API_KEY=your_azure_api_key_here
+# AZURE_OPENAI_ENDPOINT=your_azure_endpoint_here
+
+# AWS Bedrock Configuration (optional)
+# AWS_ACCESS_KEY_ID=your_aws_access_key_here
+# AWS_SECRET_ACCESS_KEY=your_aws_secret_key_here
+# AWS_DEFAULT_REGION=us-east-1
+
+# Ollama Configuration (optional)
+# OLLAMA_BASE_URL=http://localhost:11434
+
+# Instructions:
+# 1. Copy this file to .env
+# 2. Replace the placeholder values with your actual API keys
+# 3. Make sure .env is in the same directory as main_enhanced.py
+# 4. Never commit .env files to version control

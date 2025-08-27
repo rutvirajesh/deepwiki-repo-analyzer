@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+google-generativeai>=0.3.0
+python-dotenv
+tiktoken
+requests>=2.31.0
+openai>=1.30.0
+ollama>=0.4.8
+httpx==0.28.1
+
